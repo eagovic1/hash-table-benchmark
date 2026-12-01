@@ -1,0 +1,9 @@
+datum: 2026-12-01 18:32:37
+procesor: Apple M5
+RAM: 16.0 GiB
+OS: Darwin 25.6.0 arm64
+kompajler: Apple LLVM 21.0.0 (clang-2100.1.1.101)
+zastavice: -std=c++17 -O2 -Wall -Wextra -pedantic -DNDEBUG
+seed-ovi: 5, upita: 1000000 uspjesnih i 1000000 neuspjesnih, min. umetanja po mjerenju: 1000000
+postupak: 1 s zagrijavanja, seed-ovi isprepleteni kroz cijelo izvodjenje, provjera brzine jezgra prije i poslije svakog bloka, QoS user-interactive
+trajanje: 13.0 s; cekanja na brzo jezgro (po 200 ms): 0, ponovno izmjerenih blokova: 0, redova oznacenih kao slow: 0
